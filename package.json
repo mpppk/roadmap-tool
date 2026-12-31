@@ -31,8 +31,8 @@
     "playwright-cli": "playwright-cli"
   },
   "dependencies": {
-    "@orpc/client": "^1.14.0",
-    "@orpc/server": "^1.14.0",
+    "@orpc/client": "^2.0.0",
+    "@orpc/server": "^2.0.0",
     "@playwright/cli": "^0.1.11",
     "@radix-ui/react-label": "^2.1.7",
     "@radix-ui/react-select": "^2.2.6",
